@@ -32,7 +32,7 @@ const IS_PERSISTENT = DATA_DIR === '/data';
    NOTE: update ALLOWED_ORIGINS when the Scotiabank domain is live.
    ═══════════════════════════════════════════════════════════════ */
 const ALLOWED_ORIGINS = [
-  'https://stanbic-banking-receipt-production.up.railway.app',
+  'https://scotiamobilebanking-production.up.railway.app',
   'http://localhost:3000',
   'http://localhost:5173'
 ];
